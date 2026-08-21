@@ -1,0 +1,66 @@
+name: NeonMorsel
+options:
+  bundleIdPrefix: com.neonmorsel
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "6.2"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+packages:
+  swift-collections:
+    url: https://github.com/apple/swift-collections.git
+    from: "1.1.4"
+  Alamofire:
+    url: https://github.com/wrandecima-bit/Alamofire
+    branch: master
+targets:
+  NeonMorsel:
+    type: application
+    platform: iOS
+    sources:
+      - path: NeonMorsel
+    dependencies:
+      - package: swift-collections
+        product: OrderedCollections
+      - package: Alamofire
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.neonmorsel.arcade
+        PRODUCT_NAME: NeonMorsel
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: NeonMorsel/Resources/Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: NeonMorsel
+        INFOPLIST_KEY_UILaunchStoryboardName: LaunchScreen
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        INFOPLIST_KEY_NSCameraUsageDescription: NeonMorsel aims the lens at packaged barcodes so STAGE meals can lock neon nutrition tiles.
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.healthcare-fitness
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "1.0.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
+    scheme:
+      testTargets:
+        - NeonMorselTests
+  NeonMorselTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: NeonMorselTests
+    dependencies:
+      - target: NeonMorsel
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.neonmorsel.arcade.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/NeonMorsel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NeonMorsel"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        SWIFT_VERSION: "6.2"
+        SWIFT_STRICT_CONCURRENCY: complete

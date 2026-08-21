@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMRFoodBanana.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro food sprite: bit banana with pixel bruises glowing yellow-cyan, isolated on dark purple, chunky pixels, no text, no watermark."
+  }
+}

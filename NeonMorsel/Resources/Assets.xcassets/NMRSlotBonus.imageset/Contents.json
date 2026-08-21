@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMRSlotBonus.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro game icon for bonus snack: pixel candy bar and soda can exploding with lime sparkles, arcade bonus feel, dark background, chunky pixels, no readable letters, no watermark."
+  }
+}

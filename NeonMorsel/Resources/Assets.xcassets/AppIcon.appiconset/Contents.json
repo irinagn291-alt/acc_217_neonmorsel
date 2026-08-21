@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "filename": "AppIcon.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro video game app icon, square composition. A neon arcade cabinet shaped like a bite of food, glowing magenta and cyan outlines on deep purple-black background. Tiny pixel burger and ramen sprites on the cabinet screen, chunky pixels, CRT scanlines, no text, no letters, no watermark."
+  }
+}

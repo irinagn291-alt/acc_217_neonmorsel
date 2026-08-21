@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22758" systemVersion="24G90" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="NMRLoggedMorsel" representedClassName="NMRLoggedMorsel" syncable="YES">
+        <attribute name="carbValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="dayKey" attributeType="String"/>
+        <attribute name="fatValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="gramsValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="kcalValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="morselID" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="proteinValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="sku" attributeType="String"/>
+        <attribute name="slotRaw" attributeType="String"/>
+        <attribute name="stampedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="titleText" attributeType="String"/>
+    </entity>
+    <entity name="NMRQueuedMorsel" representedClassName="NMRQueuedMorsel" syncable="YES">
+        <attribute name="carbValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="dayKey" attributeType="String"/>
+        <attribute name="fatValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="gramsValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="kcalValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="morselID" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="proteinValue" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="sku" attributeType="String"/>
+        <attribute name="slotRaw" attributeType="String"/>
+        <attribute name="stampedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="titleText" attributeType="String"/>
+    </entity>
+    <entity name="NMRWishMorsel" representedClassName="NMRWishMorsel" syncable="YES">
+        <attribute name="artName" optional="YES" attributeType="String"/>
+        <attribute name="barcode" attributeType="String"/>
+        <attribute name="brandText" attributeType="String"/>
+        <attribute name="carbHundred" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="fatHundred" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="kcalHundred" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="proteinHundred" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="sku" attributeType="String"/>
+        <attribute name="titleText" attributeType="String"/>
+    </entity>
+    <entity name="NMRArcadeBoard" representedClassName="NMRArcadeBoard" syncable="YES">
+        <attribute name="badgesCSV" attributeType="String"/>
+        <attribute name="demoSeeded" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="goalCarb" attributeType="Double" defaultValueString="248" usesScalarValueType="YES"/>
+        <attribute name="goalFat" attributeType="Double" defaultValueString="71" usesScalarValueType="YES"/>
+        <attribute name="goalKcal" attributeType="Double" defaultValueString="2150" usesScalarValueType="YES"/>
+        <attribute name="goalProtein" attributeType="Double" defaultValueString="92" usesScalarValueType="YES"/>
+        <attribute name="lastPlayDay" attributeType="String"/>
+        <attribute name="onboardingDone" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="YES"/>
+        <attribute name="streakValue" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="xpValue" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
+</model>

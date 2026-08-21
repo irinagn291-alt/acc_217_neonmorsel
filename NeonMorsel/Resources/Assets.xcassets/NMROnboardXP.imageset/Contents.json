@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMROnboardXP.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro game onboarding scene: floating XP stars, pixel badges, and a flame streak icon around a neon trophy plate of food, dark arcade backdrop, chunky pixels, no readable text, no watermark."
+  }
+}

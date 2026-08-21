@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMRTexGrid.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Seamless pixel-art 16-bit retro texture: dark purple grid floor with faint cyan neon tiles and CRT scanline overlay, repeating game dungeon floor, no text, no watermark."
+  }
+}

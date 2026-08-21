@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMREmptyWish.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro empty-state: empty glowing wish chest with a single dim star, cyan and pink neon, dark purple void, chunky pixels, no readable text, no watermark."
+  }
+}

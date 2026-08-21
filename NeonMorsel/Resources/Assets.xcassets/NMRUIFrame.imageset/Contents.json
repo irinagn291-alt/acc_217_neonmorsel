@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMRUIFrame.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro UI chrome: ornate neon picture frame, double magenta-cyan pixel border with corner bolts, empty dark center, chunky pixels, no text, no watermark."
+  }
+}

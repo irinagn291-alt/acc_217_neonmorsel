@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMREmptyToday.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro empty-state illustration: empty neon plate on a dark arcade table, cyan outline glow, tiny question-mark sparkle, chunky pixels, no readable text, no watermark."
+  }
+}

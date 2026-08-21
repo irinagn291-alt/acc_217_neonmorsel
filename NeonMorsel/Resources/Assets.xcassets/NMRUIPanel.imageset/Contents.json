@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMRUIPanel.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro UI chrome: HUD panel plaque, dark slab with cyan bezel and magenta corner ticks, empty center for numbers, chunky pixels, no text, no watermark."
+  }
+}

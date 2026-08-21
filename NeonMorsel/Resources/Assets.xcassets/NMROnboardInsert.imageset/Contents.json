@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "filename": "NMROnboardInsert.png",
+      "idiom": "universal",
+      "scale": "2x"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1,
+    "comment": "Pixel-art 16-bit retro game onboarding scene: a player character inserting a glowing neon coin into an arcade cabinet labeled only with food icons, magenta cyan lime glow, dark background, chunky pixels, no readable text, no watermark."
+  }
+}

@@ -1,0 +1,799 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		028A2F5029E726260BA7C163 /* NMRCatalogClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99DC497815FA01E1011C2C92 /* NMRCatalogClient.swift */; };
+		16488956457252550B93EE1A /* Nunito-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3612CA0E69078A31C44DA511 /* Nunito-ExtraBold.ttf */; };
+		1A28AB2F29857AC33C864A83 /* CabinetLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177E66425CE7AA104975FFBF /* CabinetLaunch.swift */; };
+		1ADDD61013E176C93833E190 /* NMRMealStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A46BA658606988DB2019DD /* NMRMealStore.swift */; };
+		1C81B5688D885D9C553A00D7 /* NMRGoalsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A94835D0CEED9583936F0A3 /* NMRGoalsViewController.swift */; };
+		254E9A5FC614C385D32414C1 /* NMRArcadeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = C905849C8D66F21B81B80CFF /* NMRArcadeFactory.swift */; };
+		29F85CFCA19425F77D7B5CDE /* OrderedCollections in Frameworks */ = {isa = PBXBuildFile; productRef = 4ABD5643C103716A1EE66F25 /* OrderedCollections */; };
+		345E14CE0DFFCF76B1650D3D /* NMRSettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9FFAF7D84BB3020025F5C2B /* NMRSettingsViewModel.swift */; };
+		3481B2C5F2631ED0EA2C1AC2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECB2528242CE6862159FE91A /* AppDelegate.swift */; };
+		36B7C1A5B5B0D245306B577E /* NMRPlanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786B3129644B78065A0A391D /* NMRPlanViewModel.swift */; };
+		3F30F914D68608636BA8FDF5 /* NMROnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79A31B88D66D3823E3629130 /* NMROnboardingViewModel.swift */; };
+		41B43911356E753F6D28CAF7 /* NMRSearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B4ED5D52D9DE2D1F6B70212 /* NMRSearchViewController.swift */; };
+		4884AEE9DD264F3A2F222CDE /* NMRManaged.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00B7DA352318C41A637D49F /* NMRManaged.swift */; };
+		494B7815E3AC08D4215C0E45 /* NMRArcadeKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CB8125074EACF36C7A51B5A /* NMRArcadeKit.swift */; };
+		4A73D062BED88C16236552F9 /* Nunito-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F3BD32D81EAF47C688C39FA3 /* Nunito-Bold.ttf */; };
+		5C00D5D2C7A5503B85672C7A /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 79A8FDAC6E2D3BFD286FC1FF /* Alamofire */; };
+		5F09B21CE6EDE0C081008CF2 /* NMRArcadeShellController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07AE96E3F21E9248FD663A9B /* NMRArcadeShellController.swift */; };
+		617D51EF8D3230BEE54833E3 /* NMRPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F123B7E4C27DCC37BEFAE1D9 /* NMRPlanViewController.swift */; };
+		67FDDBBE865C08E9728317CD /* NMRAssignViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E6B98CFD5B5DEA57B0A6E4 /* NMRAssignViewModel.swift */; };
+		689CA3BF3AEF2F071FB32EDE /* NMRSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 278DD72E9FF012E7F27F50F2 /* NMRSettingsViewController.swift */; };
+		6ACBF9E4CA4BEC315A9E4330 /* NMRGoalsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265DF5AE7781A1746DCA4BFC /* NMRGoalsViewModel.swift */; };
+		701E73119BE11EC1BE5A6196 /* NMRScanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9627EB8544B6CA2301E8FC49 /* NMRScanViewModel.swift */; };
+		7E51F0843A2C0F2B81088F43 /* NMRDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDA7A7291B06DD33AF66B67F /* NMRDetailViewModel.swift */; };
+		7FB2B0C4F93585C3C746DAD7 /* NMROnboardingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95DBAB7101CB8129EE9BCCA /* NMROnboardingViewController.swift */; };
+		8909C2B2BF1EBFAA4DE7A6B5 /* NMREatenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF3DEF4D5B13AACBA82EC2B /* NMREatenViewModel.swift */; };
+		96EC001E7A9F46F68D51551A /* NMREatenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B95F44FD7185DE71803879C /* NMREatenViewController.swift */; };
+		99928A8E91232206E87C1F5D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A2BFB00270722C696B85C4B0 /* LaunchScreen.storyboard */; };
+		9A0CC2B103F1C4D950BF0572 /* NMRSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F944F9B40C2BFE66498A204 /* NMRSearchViewModel.swift */; };
+		9A6AA9159A01ECACC496A06A /* NMRAssignViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA3E0D2C3D421741FD32F96E /* NMRAssignViewController.swift */; };
+		A0532EBA2B552960FF1AD3C0 /* NMRDayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C428D38A600A790722C001 /* NMRDayViewModel.swift */; };
+		A35F15ED0B380623CD3DA3E9 /* NMRTodayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27AD6E5423F6052EEA409D2E /* NMRTodayViewController.swift */; };
+		A451E464E0A342D02A4C2D74 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D439A57890CBB21FDEC5B931 /* SceneDelegate.swift */; };
+		A45706EC70AF5476B481BB1F /* NMRSideDeckController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9EFB10EA7101D9E1FF50AB /* NMRSideDeckController.swift */; };
+		A5668117B0557EBDBC410199 /* ArcadeCipher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B1FC607D65CD0985876037 /* ArcadeCipher.swift */; };
+		A779D08FB2DF1C051EA86A11 /* NMRWishViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD67E4564E6A90BDAF700D48 /* NMRWishViewController.swift */; };
+		A78E3903F0B6EBB7CE61F488 /* NMRDayViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB9D439B0041B57989ED0C32 /* NMRDayViewModelTests.swift */; };
+		A96E8429D40F016555B9240C /* Nunito-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C29F10A8326EF696944DE092 /* Nunito-Regular.ttf */; };
+		AF31437DEF036F14706A72B5 /* NMRArcadeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C6D03E7E5F9C637EA1A3EE /* NMRArcadeEngine.swift */; };
+		BD9B8382F1A3331963954DB2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B775C3FB7AE83E8575EE495F /* Assets.xcassets */; };
+		C541D2AE554DBF9FC68A4A31 /* NMRDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D2C8CDED3DA31A8B85BBE1 /* NMRDetailViewController.swift */; };
+		D1E546FF58E4B49215B849D9 /* NMRDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20A8E1F2580B813D671F703 /* NMRDomain.swift */; };
+		D65F065BA4E4908E852B2ACE /* NMRWishViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B861EEE2209FDED52EDE049F /* NMRWishViewModel.swift */; };
+		DEDA0ACCA14013C8D7D9E5E4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E0B725339C2037F8FD7F0B9B /* Main.storyboard */; };
+		E2DA17A22A317FF4DEF7076D /* NMRTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4E130BA5BAC4488B17C723 /* NMRTableViewCell.swift */; };
+		EEE5403F82279258FE8E8094 /* NMRScanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD995B8ED5DAE38B239580F0 /* NMRScanViewController.swift */; };
+		F977839F69F8B9327C35F133 /* NMRMealStore.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 53ED0EA15BF02C89F43C427E /* NMRMealStore.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		86B1EEB1084D1F1C3BF5846B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 988A5312EDC15CFA3F8F77BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 336DAA212DEA048DB2ABC1E9;
+			remoteInfo = NeonMorsel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02D2C8CDED3DA31A8B85BBE1 /* NMRDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRDetailViewController.swift; sourceTree = "<group>"; };
+		074751D5E6C33E6A3B710FEC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		07AE96E3F21E9248FD663A9B /* NMRArcadeShellController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRArcadeShellController.swift; sourceTree = "<group>"; };
+		0F780EC712B84CEFC916DB77 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		0F944F9B40C2BFE66498A204 /* NMRSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSearchViewModel.swift; sourceTree = "<group>"; };
+		177E66425CE7AA104975FFBF /* CabinetLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CabinetLaunch.swift; sourceTree = "<group>"; };
+		1B95F44FD7185DE71803879C /* NMREatenViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMREatenViewController.swift; sourceTree = "<group>"; };
+		265DF5AE7781A1746DCA4BFC /* NMRGoalsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRGoalsViewModel.swift; sourceTree = "<group>"; };
+		278DD72E9FF012E7F27F50F2 /* NMRSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSettingsViewController.swift; sourceTree = "<group>"; };
+		27AD6E5423F6052EEA409D2E /* NMRTodayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRTodayViewController.swift; sourceTree = "<group>"; };
+		2B4ED5D52D9DE2D1F6B70212 /* NMRSearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSearchViewController.swift; sourceTree = "<group>"; };
+		303B1F2CC4C370A614F3F4F4 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		3612CA0E69078A31C44DA511 /* Nunito-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-ExtraBold.ttf"; sourceTree = "<group>"; };
+		3A94835D0CEED9583936F0A3 /* NMRGoalsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRGoalsViewController.swift; sourceTree = "<group>"; };
+		3A9EFB10EA7101D9E1FF50AB /* NMRSideDeckController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSideDeckController.swift; sourceTree = "<group>"; };
+		56C6C16B8A4BC0D5635A65B5 /* NeonMorsel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NeonMorsel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CB8125074EACF36C7A51B5A /* NMRArcadeKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRArcadeKit.swift; sourceTree = "<group>"; };
+		64C428D38A600A790722C001 /* NMRDayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRDayViewModel.swift; sourceTree = "<group>"; };
+		67E6B98CFD5B5DEA57B0A6E4 /* NMRAssignViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRAssignViewModel.swift; sourceTree = "<group>"; };
+		73C6D03E7E5F9C637EA1A3EE /* NMRArcadeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRArcadeEngine.swift; sourceTree = "<group>"; };
+		786B3129644B78065A0A391D /* NMRPlanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRPlanViewModel.swift; sourceTree = "<group>"; };
+		79A31B88D66D3823E3629130 /* NMROnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMROnboardingViewModel.swift; sourceTree = "<group>"; };
+		9627EB8544B6CA2301E8FC49 /* NMRScanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRScanViewModel.swift; sourceTree = "<group>"; };
+		98A46BA658606988DB2019DD /* NMRMealStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRMealStore.swift; sourceTree = "<group>"; };
+		99DC497815FA01E1011C2C92 /* NMRCatalogClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRCatalogClient.swift; sourceTree = "<group>"; };
+		9BF3DEF4D5B13AACBA82EC2B /* NMREatenViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMREatenViewModel.swift; sourceTree = "<group>"; };
+		A3B1FC607D65CD0985876037 /* ArcadeCipher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcadeCipher.swift; sourceTree = "<group>"; };
+		A9FFAF7D84BB3020025F5C2B /* NMRSettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSettingsViewModel.swift; sourceTree = "<group>"; };
+		AB9D439B0041B57989ED0C32 /* NMRDayViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRDayViewModelTests.swift; sourceTree = "<group>"; };
+		B4C0C61054FC6881D07B7B96 /* NeonMorselTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NeonMorselTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B775C3FB7AE83E8575EE495F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B861EEE2209FDED52EDE049F /* NMRWishViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRWishViewModel.swift; sourceTree = "<group>"; };
+		BDA7A7291B06DD33AF66B67F /* NMRDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRDetailViewModel.swift; sourceTree = "<group>"; };
+		C29F10A8326EF696944DE092 /* Nunito-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Regular.ttf"; sourceTree = "<group>"; };
+		C905849C8D66F21B81B80CFF /* NMRArcadeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRArcadeFactory.swift; sourceTree = "<group>"; };
+		C95DBAB7101CB8129EE9BCCA /* NMROnboardingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMROnboardingViewController.swift; sourceTree = "<group>"; };
+		C9A0A783BE6E9583EDB0FD46 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CD67E4564E6A90BDAF700D48 /* NMRWishViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRWishViewController.swift; sourceTree = "<group>"; };
+		CD995B8ED5DAE38B239580F0 /* NMRScanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRScanViewController.swift; sourceTree = "<group>"; };
+		CF4E130BA5BAC4488B17C723 /* NMRTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRTableViewCell.swift; sourceTree = "<group>"; };
+		D00B7DA352318C41A637D49F /* NMRManaged.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRManaged.swift; sourceTree = "<group>"; };
+		D20A8E1F2580B813D671F703 /* NMRDomain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRDomain.swift; sourceTree = "<group>"; };
+		D439A57890CBB21FDEC5B931 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		DBF9F7507BBEFE78E7F0C928 /* NMRMealStore.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = NMRMealStore.xcdatamodel; sourceTree = "<group>"; };
+		ECB2528242CE6862159FE91A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F123B7E4C27DCC37BEFAE1D9 /* NMRPlanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRPlanViewController.swift; sourceTree = "<group>"; };
+		F3BD32D81EAF47C688C39FA3 /* Nunito-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-Bold.ttf"; sourceTree = "<group>"; };
+		FA3E0D2C3D421741FD32F96E /* NMRAssignViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRAssignViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5D5A71604D6EBDEEFADD34D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29F85CFCA19425F77D7B5CDE /* OrderedCollections in Frameworks */,
+				5C00D5D2C7A5503B85672C7A /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		294F1D7F98BA95EDD192265C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3A94835D0CEED9583936F0A3 /* NMRGoalsViewController.swift */,
+				265DF5AE7781A1746DCA4BFC /* NMRGoalsViewModel.swift */,
+				278DD72E9FF012E7F27F50F2 /* NMRSettingsViewController.swift */,
+				A9FFAF7D84BB3020025F5C2B /* NMRSettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		323F7CA67C5345341F5DA6CC = {
+			isa = PBXGroup;
+			children = (
+				CC6DA7371C29D9AFEC436148 /* NeonMorsel */,
+				B7AFD1E3D98BBAD84254C82A /* NeonMorselTests */,
+				C73F6693C5CC6F2719831CC1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5A88BFCF4E325CAE24B44A2C /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				07AE96E3F21E9248FD663A9B /* NMRArcadeShellController.swift */,
+				3A9EFB10EA7101D9E1FF50AB /* NMRSideDeckController.swift */,
+			);
+			path = Menu;
+			sourceTree = "<group>";
+		};
+		5E7ABF2E83FD540437CE8B7C /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				64C428D38A600A790722C001 /* NMRDayViewModel.swift */,
+				27AD6E5423F6052EEA409D2E /* NMRTodayViewController.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		64FE405903CA9DE4FCFEDB60 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ECB2528242CE6862159FE91A /* AppDelegate.swift */,
+				A3B1FC607D65CD0985876037 /* ArcadeCipher.swift */,
+				177E66425CE7AA104975FFBF /* CabinetLaunch.swift */,
+				C905849C8D66F21B81B80CFF /* NMRArcadeFactory.swift */,
+				D439A57890CBB21FDEC5B931 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		783B4DD2854F0F94E62C1112 /* Plan */ = {
+			isa = PBXGroup;
+			children = (
+				F123B7E4C27DCC37BEFAE1D9 /* NMRPlanViewController.swift */,
+				786B3129644B78065A0A391D /* NMRPlanViewModel.swift */,
+			);
+			path = Plan;
+			sourceTree = "<group>";
+		};
+		7E63B120D875B5C9B63AD791 /* Wish */ = {
+			isa = PBXGroup;
+			children = (
+				CD67E4564E6A90BDAF700D48 /* NMRWishViewController.swift */,
+				B861EEE2209FDED52EDE049F /* NMRWishViewModel.swift */,
+			);
+			path = Wish;
+			sourceTree = "<group>";
+		};
+		830ACFFBADA808438E6D1306 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				73C6D03E7E5F9C637EA1A3EE /* NMRArcadeEngine.swift */,
+				5CB8125074EACF36C7A51B5A /* NMRArcadeKit.swift */,
+				99DC497815FA01E1011C2C92 /* NMRCatalogClient.swift */,
+				D20A8E1F2580B813D671F703 /* NMRDomain.swift */,
+				CF4E130BA5BAC4488B17C723 /* NMRTableViewCell.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8DD34F45F09DD590A7234968 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				DD319A58C87FEFE5D315635B /* Nunito */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		94BE77A2730DDEFED5366362 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B775C3FB7AE83E8575EE495F /* Assets.xcassets */,
+				C9A0A783BE6E9583EDB0FD46 /* Info.plist */,
+				8DD34F45F09DD590A7234968 /* Fonts */,
+				A2BFB00270722C696B85C4B0 /* LaunchScreen.storyboard */,
+				E0B725339C2037F8FD7F0B9B /* Main.storyboard */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B0F9A7432F10519B0FBA3870 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				C95DBAB7101CB8129EE9BCCA /* NMROnboardingViewController.swift */,
+				79A31B88D66D3823E3629130 /* NMROnboardingViewModel.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		B7AFD1E3D98BBAD84254C82A /* NeonMorselTests */ = {
+			isa = PBXGroup;
+			children = (
+				AB9D439B0041B57989ED0C32 /* NMRDayViewModelTests.swift */,
+			);
+			path = NeonMorselTests;
+			sourceTree = "<group>";
+		};
+		C308689814B1C280B64E7BF5 /* Scan */ = {
+			isa = PBXGroup;
+			children = (
+				FA3E0D2C3D421741FD32F96E /* NMRAssignViewController.swift */,
+				67E6B98CFD5B5DEA57B0A6E4 /* NMRAssignViewModel.swift */,
+				02D2C8CDED3DA31A8B85BBE1 /* NMRDetailViewController.swift */,
+				BDA7A7291B06DD33AF66B67F /* NMRDetailViewModel.swift */,
+				CD995B8ED5DAE38B239580F0 /* NMRScanViewController.swift */,
+				9627EB8544B6CA2301E8FC49 /* NMRScanViewModel.swift */,
+				2B4ED5D52D9DE2D1F6B70212 /* NMRSearchViewController.swift */,
+				0F944F9B40C2BFE66498A204 /* NMRSearchViewModel.swift */,
+			);
+			path = Scan;
+			sourceTree = "<group>";
+		};
+		C73F6693C5CC6F2719831CC1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				56C6C16B8A4BC0D5635A65B5 /* NeonMorsel.app */,
+				B4C0C61054FC6881D07B7B96 /* NeonMorselTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC6DA7371C29D9AFEC436148 /* NeonMorsel */ = {
+			isa = PBXGroup;
+			children = (
+				64FE405903CA9DE4FCFEDB60 /* App */,
+				FB8151462DF8B9F05D8DA6BB /* Eaten */,
+				5A88BFCF4E325CAE24B44A2C /* Menu */,
+				B0F9A7432F10519B0FBA3870 /* Onboarding */,
+				D2E17EB577B784ACC5F5DA35 /* Persistence */,
+				783B4DD2854F0F94E62C1112 /* Plan */,
+				94BE77A2730DDEFED5366362 /* Resources */,
+				C308689814B1C280B64E7BF5 /* Scan */,
+				294F1D7F98BA95EDD192265C /* Settings */,
+				830ACFFBADA808438E6D1306 /* Shared */,
+				5E7ABF2E83FD540437CE8B7C /* Today */,
+				7E63B120D875B5C9B63AD791 /* Wish */,
+			);
+			path = NeonMorsel;
+			sourceTree = "<group>";
+		};
+		D2E17EB577B784ACC5F5DA35 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				D00B7DA352318C41A637D49F /* NMRManaged.swift */,
+				98A46BA658606988DB2019DD /* NMRMealStore.swift */,
+				53ED0EA15BF02C89F43C427E /* NMRMealStore.xcdatamodeld */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		DD319A58C87FEFE5D315635B /* Nunito */ = {
+			isa = PBXGroup;
+			children = (
+				303B1F2CC4C370A614F3F4F4 /* LICENSE */,
+				F3BD32D81EAF47C688C39FA3 /* Nunito-Bold.ttf */,
+				3612CA0E69078A31C44DA511 /* Nunito-ExtraBold.ttf */,
+				C29F10A8326EF696944DE092 /* Nunito-Regular.ttf */,
+			);
+			path = Nunito;
+			sourceTree = "<group>";
+		};
+		FB8151462DF8B9F05D8DA6BB /* Eaten */ = {
+			isa = PBXGroup;
+			children = (
+				1B95F44FD7185DE71803879C /* NMREatenViewController.swift */,
+				9BF3DEF4D5B13AACBA82EC2B /* NMREatenViewModel.swift */,
+			);
+			path = Eaten;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		336DAA212DEA048DB2ABC1E9 /* NeonMorsel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D2F36341F987AFEB81B1529 /* Build configuration list for PBXNativeTarget "NeonMorsel" */;
+			buildPhases = (
+				A66D7F9C06519B79B2993DFA /* Sources */,
+				6199BB98111DA7C9406A954A /* Resources */,
+				5D5A71604D6EBDEEFADD34D6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NeonMorsel;
+			packageProductDependencies = (
+				4ABD5643C103716A1EE66F25 /* OrderedCollections */,
+				79A8FDAC6E2D3BFD286FC1FF /* Alamofire */,
+			);
+			productName = NeonMorsel;
+			productReference = 56C6C16B8A4BC0D5635A65B5 /* NeonMorsel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FF3323AF55C666429E4BFB31 /* NeonMorselTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 56CAC5F6A3DF5CE55BCC00C7 /* Build configuration list for PBXNativeTarget "NeonMorselTests" */;
+			buildPhases = (
+				B61DB9F9AD2836788CF83AB1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				971D1429886A646D65F8801F /* PBXTargetDependency */,
+			);
+			name = NeonMorselTests;
+			packageProductDependencies = (
+			);
+			productName = NeonMorselTests;
+			productReference = B4C0C61054FC6881D07B7B96 /* NeonMorselTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		988A5312EDC15CFA3F8F77BA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					336DAA212DEA048DB2ABC1E9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E2025A7F2C4B076E43BC5C62 /* Build configuration list for PBXProject "NeonMorsel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 323F7CA67C5345341F5DA6CC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B075D836FF9C3BFB6929618C /* XCRemoteSwiftPackageReference "Alamofire" */,
+				1E04C4C53BA3C8DF1D35448C /* XCRemoteSwiftPackageReference "swift-collections" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C73F6693C5CC6F2719831CC1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				336DAA212DEA048DB2ABC1E9 /* NeonMorsel */,
+				FF3323AF55C666429E4BFB31 /* NeonMorselTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6199BB98111DA7C9406A954A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD9B8382F1A3331963954DB2 /* Assets.xcassets in Resources */,
+				99928A8E91232206E87C1F5D /* LaunchScreen.storyboard in Resources */,
+				DEDA0ACCA14013C8D7D9E5E4 /* Main.storyboard in Resources */,
+				4A73D062BED88C16236552F9 /* Nunito-Bold.ttf in Resources */,
+				16488956457252550B93EE1A /* Nunito-ExtraBold.ttf in Resources */,
+				A96E8429D40F016555B9240C /* Nunito-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A66D7F9C06519B79B2993DFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3481B2C5F2631ED0EA2C1AC2 /* AppDelegate.swift in Sources */,
+				A5668117B0557EBDBC410199 /* ArcadeCipher.swift in Sources */,
+				1A28AB2F29857AC33C864A83 /* CabinetLaunch.swift in Sources */,
+				AF31437DEF036F14706A72B5 /* NMRArcadeEngine.swift in Sources */,
+				254E9A5FC614C385D32414C1 /* NMRArcadeFactory.swift in Sources */,
+				494B7815E3AC08D4215C0E45 /* NMRArcadeKit.swift in Sources */,
+				5F09B21CE6EDE0C081008CF2 /* NMRArcadeShellController.swift in Sources */,
+				9A6AA9159A01ECACC496A06A /* NMRAssignViewController.swift in Sources */,
+				67FDDBBE865C08E9728317CD /* NMRAssignViewModel.swift in Sources */,
+				028A2F5029E726260BA7C163 /* NMRCatalogClient.swift in Sources */,
+				A0532EBA2B552960FF1AD3C0 /* NMRDayViewModel.swift in Sources */,
+				C541D2AE554DBF9FC68A4A31 /* NMRDetailViewController.swift in Sources */,
+				7E51F0843A2C0F2B81088F43 /* NMRDetailViewModel.swift in Sources */,
+				D1E546FF58E4B49215B849D9 /* NMRDomain.swift in Sources */,
+				96EC001E7A9F46F68D51551A /* NMREatenViewController.swift in Sources */,
+				8909C2B2BF1EBFAA4DE7A6B5 /* NMREatenViewModel.swift in Sources */,
+				1C81B5688D885D9C553A00D7 /* NMRGoalsViewController.swift in Sources */,
+				6ACBF9E4CA4BEC315A9E4330 /* NMRGoalsViewModel.swift in Sources */,
+				4884AEE9DD264F3A2F222CDE /* NMRManaged.swift in Sources */,
+				1ADDD61013E176C93833E190 /* NMRMealStore.swift in Sources */,
+				F977839F69F8B9327C35F133 /* NMRMealStore.xcdatamodeld in Sources */,
+				7FB2B0C4F93585C3C746DAD7 /* NMROnboardingViewController.swift in Sources */,
+				3F30F914D68608636BA8FDF5 /* NMROnboardingViewModel.swift in Sources */,
+				617D51EF8D3230BEE54833E3 /* NMRPlanViewController.swift in Sources */,
+				36B7C1A5B5B0D245306B577E /* NMRPlanViewModel.swift in Sources */,
+				EEE5403F82279258FE8E8094 /* NMRScanViewController.swift in Sources */,
+				701E73119BE11EC1BE5A6196 /* NMRScanViewModel.swift in Sources */,
+				41B43911356E753F6D28CAF7 /* NMRSearchViewController.swift in Sources */,
+				9A0CC2B103F1C4D950BF0572 /* NMRSearchViewModel.swift in Sources */,
+				689CA3BF3AEF2F071FB32EDE /* NMRSettingsViewController.swift in Sources */,
+				345E14CE0DFFCF76B1650D3D /* NMRSettingsViewModel.swift in Sources */,
+				A45706EC70AF5476B481BB1F /* NMRSideDeckController.swift in Sources */,
+				E2DA17A22A317FF4DEF7076D /* NMRTableViewCell.swift in Sources */,
+				A35F15ED0B380623CD3DA3E9 /* NMRTodayViewController.swift in Sources */,
+				A779D08FB2DF1C051EA86A11 /* NMRWishViewController.swift in Sources */,
+				D65F065BA4E4908E852B2ACE /* NMRWishViewModel.swift in Sources */,
+				A451E464E0A342D02A4C2D74 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B61DB9F9AD2836788CF83AB1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A78E3903F0B6EBB7CE61F488 /* NMRDayViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		971D1429886A646D65F8801F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 336DAA212DEA048DB2ABC1E9 /* NeonMorsel */;
+			targetProxy = 86B1EEB1084D1F1C3BF5846B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A2BFB00270722C696B85C4B0 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0F780EC712B84CEFC916DB77 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		E0B725339C2037F8FD7F0B9B /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				074751D5E6C33E6A3B710FEC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0CA9F4BE2BE8B91C2394B7B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neonmorsel.arcade.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NeonMorsel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NeonMorsel";
+			};
+			name = Release;
+		};
+		38EC09464F8465062F3C0DD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NeonMorsel/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NeonMorsel;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "NeonMorsel aims the lens at packaged barcodes so STAGE meals can lock neon nutrition tiles.";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.neonmorsel.arcade;
+				PRODUCT_NAME = NeonMorsel;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		674C9CF56289282FE20D2755 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.2;
+			};
+			name = Release;
+		};
+		A64F8638DCAB11FD6F01A8F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neonmorsel.arcade.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NeonMorsel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NeonMorsel";
+			};
+			name = Debug;
+		};
+		A9B5E57A333C6AA2068D3914 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.2;
+			};
+			name = Debug;
+		};
+		B25E883C0B9698AD976D8F5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NeonMorsel/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NeonMorsel;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "NeonMorsel aims the lens at packaged barcodes so STAGE meals can lock neon nutrition tiles.";
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.neonmorsel.arcade;
+				PRODUCT_NAME = NeonMorsel;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		56CAC5F6A3DF5CE55BCC00C7 /* Build configuration list for PBXNativeTarget "NeonMorselTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A64F8638DCAB11FD6F01A8F0 /* Debug */,
+				0CA9F4BE2BE8B91C2394B7B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D2F36341F987AFEB81B1529 /* Build configuration list for PBXNativeTarget "NeonMorsel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B25E883C0B9698AD976D8F5F /* Debug */,
+				38EC09464F8465062F3C0DD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E2025A7F2C4B076E43BC5C62 /* Build configuration list for PBXProject "NeonMorsel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9B5E57A333C6AA2068D3914 /* Debug */,
+				674C9CF56289282FE20D2755 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1E04C4C53BA3C8DF1D35448C /* XCRemoteSwiftPackageReference "swift-collections" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-collections.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.4;
+			};
+		};
+		B075D836FF9C3BFB6929618C /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/wrandecima-bit/Alamofire";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4ABD5643C103716A1EE66F25 /* OrderedCollections */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1E04C4C53BA3C8DF1D35448C /* XCRemoteSwiftPackageReference "swift-collections" */;
+			productName = OrderedCollections;
+		};
+		79A8FDAC6E2D3BFD286FC1FF /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B075D836FF9C3BFB6929618C /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		53ED0EA15BF02C89F43C427E /* NMRMealStore.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				DBF9F7507BBEFE78E7F0C928 /* NMRMealStore.xcdatamodel */,
+			);
+			currentVersion = DBF9F7507BBEFE78E7F0C928 /* NMRMealStore.xcdatamodel */;
+			path = NMRMealStore.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 988A5312EDC15CFA3F8F77BA /* Project object */;
+}
