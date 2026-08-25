@@ -77,11 +77,11 @@
 		278DD72E9FF012E7F27F50F2 /* NMRSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSettingsViewController.swift; sourceTree = "<group>"; };
 		27AD6E5423F6052EEA409D2E /* NMRTodayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRTodayViewController.swift; sourceTree = "<group>"; };
 		2B4ED5D52D9DE2D1F6B70212 /* NMRSearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSearchViewController.swift; sourceTree = "<group>"; };
-		303B1F2CC4C370A614F3F4F4 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		303B1F2CC4C370A614F3F4F4 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
 		3612CA0E69078A31C44DA511 /* Nunito-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-ExtraBold.ttf"; sourceTree = "<group>"; };
 		3A94835D0CEED9583936F0A3 /* NMRGoalsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRGoalsViewController.swift; sourceTree = "<group>"; };
 		3A9EFB10EA7101D9E1FF50AB /* NMRSideDeckController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRSideDeckController.swift; sourceTree = "<group>"; };
-		56C6C16B8A4BC0D5635A65B5 /* NeonMorsel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NeonMorsel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		56C6C16B8A4BC0D5635A65B5 /* NeonMorsel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeonMorsel.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5CB8125074EACF36C7A51B5A /* NMRArcadeKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRArcadeKit.swift; sourceTree = "<group>"; };
 		64C428D38A600A790722C001 /* NMRDayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRDayViewModel.swift; sourceTree = "<group>"; };
 		67E6B98CFD5B5DEA57B0A6E4 /* NMRAssignViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NMRAssignViewModel.swift; sourceTree = "<group>"; };
@@ -540,7 +540,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.neonmorsel.arcade;
 				PRODUCT_NAME = NeonMorsel;
 				SDKROOT = iphoneos;
@@ -709,7 +709,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.neonmorsel.arcade;
 				PRODUCT_NAME = NeonMorsel;
 				SDKROOT = iphoneos;
